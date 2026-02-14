@@ -1,0 +1,912 @@
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta content="ie=edge" http-equiv="x-ua-compatible" />
+    <meta
+      content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no"
+      name="viewport"
+    />
+    <meta content="all" name="robots" />
+    <meta content="e-prose Studio" name="author" />
+    <meta content="" name="description" />
+    <meta content="website" property="og:type" />
+    <meta content="" property="og:url" />
+    <meta
+      content="e-prose Studio — Creative websites that convert"
+      property="og:title"
+    />
+    <meta content="" property="og:description" />
+    <meta content="" property="og:image" />
+    <meta content="1280" property="og:image:width" />
+    <meta content="672" property="og:image:height" />
+    <link href="assets/img/favicon.png" rel="icon" type="image/png" />
+    <link href="index.html" rel="canonical" />
+    <title>Contact - Eprose</title>
+    <link
+      as="style"
+      href="assets/dist/css/normalize.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+      rel="preload"
+    />
+    <link href="assets/dist/css/normalize.css" rel="stylesheet" />
+    <link
+      as="style"
+      href="main.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+      rel="preload"
+    />
+    <link href="main.css" rel="stylesheet" />
+    <style type="text/css">
+      body,
+      #hero {
+        min-height: 100vh;
+      }
+      #loading-overlay {
+        position: fixed;
+        opacity: 0;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #1d2145;
+        z-index: 9999;
+        pointer-events: none;
+        transition: opacity 600ms cubic-bezier(0.19, 1, 0.22, 1);
+      }
+      body.loading #loading-overlay {
+        opacity: 1;
+        pointer-events: auto;
+      }
+    </style>
+  </head>
+  <body class="loading root">
+    <section id="webglBubble"></section>
+    <div id="hamburger">
+      <svg
+        fill="none"
+        height="61"
+        viewbox="0 0 30 61"
+        width="30"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g clip-path="url(#clip0_1490_325)">
+          <path
+            class="lineA"
+            d="M5.07849 11V60"
+            stroke="#EEEEF2"
+            stroke-width="2"
+          ></path>
+          <path
+            class="lineB"
+            d="M15.0785 16V45"
+            stroke="#EEEEF2"
+            stroke-width="2"
+          ></path>
+          <path
+            class="lineC"
+            d="M25.0784 1V50"
+            stroke="#EEEEF2"
+            stroke-width="2"
+          ></path>
+          <path
+            class="pointA"
+            clip-rule="evenodd"
+            d="M5.07843 11L9 8.4482L9 3.61273L5.07843 1L1.07843 3.61273L1 8.4482L5.07843 11Z"
+            fill-rule="evenodd"
+            stroke="#EEEEF2"
+            stroke-width="2"
+          ></path>
+          <path
+            class="pointB"
+            clip-rule="evenodd"
+            d="M25.0784 60L29 57.4482V52.6127L25.0784 50L21.0784 52.6127L21 57.4482L25.0784 60Z"
+            fill-rule="evenodd"
+            stroke="#EEEEF2"
+            stroke-width="2"
+          ></path>
+        </g>
+      </svg>
+    </div>
+    <a
+      aria-label="Get back to the home page"
+      class="nav-link"
+      href="index.html"
+      id="logo"
+    >
+      <svg
+        width="100"
+        height="100"
+        viewBox="0 0 100 100"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <!-- Background -->
+        <circle cx="50" cy="50" r="50" fill="#fff" />
+
+        <!-- Outer red rings -->
+        <circle
+          cx="50"
+          cy="50"
+          r="48"
+          fill="none"
+          stroke="#E30613"
+          stroke-width="1.5"
+        />
+        <circle
+          cx="50"
+          cy="50"
+          r="45"
+          fill="none"
+          stroke="#E30613"
+          stroke-width="0.5"
+        />
+
+        <!-- Main artistic motif -->
+        <path
+          d="M20 45 Q30 25 50 25 T80 45 
+           M25 47 Q35 30 50 30 T75 47 
+           M15 50 L85 50"
+          fill="none"
+          stroke="#E30613"
+          stroke-width="2"
+          stroke-linecap="round"
+        />
+
+        <path
+          d="M30 28 L30 50 
+           M40 25 L40 50 
+           M50 25 L50 50 
+           M60 25 L60 50 
+           M70 28 L70 50"
+          stroke="#E30613"
+          stroke-width="0.8"
+        />
+
+        <!-- Title -->
+        <text
+          x="50"
+          y="60"
+          font-family="Arial, sans-serif"
+          font-weight="bold"
+          font-size="8"
+          fill="#E30613"
+          text-anchor="middle"
+        >
+          OLYMPE DES ARTS
+        </text>
+
+        <text
+          x="50"
+          y="70"
+          font-family="Arial, sans-serif"
+          font-size="3.5"
+          fill="#E30613"
+          text-anchor="middle"
+          letter-spacing="0.1"
+        >
+          ASSOCIATION ARTISTIQUE ET CULTURELLE
+        </text>
+
+        <!-- Circular top text (perfectly centered, fully visible, no shape hiding) -->
+        <path
+          id="topArc"
+          d="M 12,50 A 38 38 0 0 1 88,50"
+          fill="none"
+          stroke="none"
+        />
+
+        <text
+          font-family="Arial, sans-serif"
+          font-size="4.5"
+          fill="#E30613"
+          text-anchor="middle"
+        >
+          <textPath href="#topArc" startOffset="50%">
+            Association Artistique et Culturelle Olympe des Arts
+          </textPath>
+        </text>
+      </svg>
+    </a>
+    <!-- MENU -->
+    <div id="menu-slide">
+      <div>
+        <nav id="links">
+          <div>
+            <a
+              class="nav-link mask-link"
+              data-id="work"
+              href="work.html"
+              aria-label="Work"
+            >
+              <span> Work </span>
+              <i class="dot work-dot">
+                <svg
+                  viewBox="0 0 10 11"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10 8.12543L5 11L-2.25534e-07 8.12543L2.3356e-07 2.87401L5 2.18537e-07L10 2.87401L10 8.12543Z"
+                  />
+                </svg>
+              </i>
+            </a>
+            <a
+              class="nav-link mask-link"
+              data-id="Services"
+              href="service.html"
+              aria-label="Services"
+            >
+              <span> Services </span>
+              <i class="dot work-dot">
+                <svg
+                  viewBox="0 0 10 11"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10 8.12543L5 11L-2.25534e-07 8.12543L2.3356e-07 2.87401L5 2.18537e-07L10 2.87401L10 8.12543Z"
+                  />
+                </svg>
+              </i>
+            </a>
+            <a
+              class="nav-link mask-link"
+              data-id="Studio"
+              href="studio.html"
+              aria-label="Studio"
+            >
+              <span> Studio </span>
+              <i class="dot work-dot">
+                <svg
+                  viewBox="0 0 10 11"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10 8.12543L5 11L-2.25534e-07 8.12543L2.3356e-07 2.87401L5 2.18537e-07L10 2.87401L10 8.12543Z"
+                  />
+                </svg>
+              </i>
+            </a>
+            <a
+              class="nav-link mask-link"
+              data-id="Contact"
+              href="contact.html"
+              aria-label="Contact"
+            >
+              <span> Contact </span>
+              <i class="dot work-dot">
+                <svg
+                  viewBox="0 0 10 11"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10 8.12543L5 11L-2.25534e-07 8.12543L2.3356e-07 2.87401L5 2.18537e-07L10 2.87401L10 8.12543Z"
+                  />
+                </svg>
+              </i>
+            </a>
+          </div>
+        </nav>
+        <div class="social bs-12">
+          <a aria-label="Linkedin" class="text-link" href="" target="_blank">
+            Linkedin
+          </a>
+          <a aria-label="Instagram" class="text-link" href="" target="_blank">
+            Instagram
+          </a>
+          <a aria-label="Twitter" class="text-link" href="" target="_blank">
+            Twitter
+          </a>
+          <a aria-label="Behance" class="text-link" href="" target="_blank">
+            Behance
+          </a>
+          <a aria-label="Dribbble" class="text-link" href="" target="_blank">
+            Dribbble
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="page-to-page">
+      <svg
+        fill="none"
+        preserveaspectratio="none"
+        viewbox="0 0 1420 880"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 20C0 8.95429 8.86995 0 19.9156 0C68.0089 0 189.957 0 236.667 0C317.505 0 392.495 0 473.333 0C556.906 0 626.428 0 710 0C800.016 0 856.651 0 946.667 0C1067.34 0 1062.66 0 1183.33 0C1273.85 0 1361.73 0 1400 0C1411.05 0 1420 8.95431 1420 20V860C1420 871.046 1411.05 880 1400 880H20C8.95432 880 0 871.046 0 860V20Z"
+          fill="#1D2145"
+          id="pageBgAnim2"
+        ></path>
+      </svg>
+      <svg
+        fill="none"
+        preserveaspectratio="none"
+        viewbox="0 0 1420 880"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 20C0 8.95429 8.86995 0 19.9156 0C68.0089 0 189.957 0 236.667 0C317.505 0 392.495 0 473.333 0C556.906 0 626.428 0 710 0C800.016 0 856.651 0 946.667 0C1067.34 0 1062.66 0 1183.33 0C1273.85 0 1361.73 0 1400 0C1411.05 0 1420 8.95431 1420 20V860C1420 871.046 1411.05 880 1400 880H20C8.95432 880 0 871.046 0 860V20Z"
+          fill="#1D2145"
+          id="pageBgAnim"
+        ></path>
+      </svg>
+    </div>
+    <!-- AJAX CONTENT HOLDER -->
+    <main id="smooth-wrapper">
+      <!-- SMOOTH SCROLLING CONTENT -->
+      <div class="content contact" data-work="root">
+        <!-- success -->
+        <div id="success-message">
+          <div class="center bs-xl-10 bs-xs-16">
+            <h2 class="bs-160">Success</h2>
+            <p>
+              Merci pour votre message, nous vous contacterons dans les 24
+              heures.
+            </p>
+            <button class="jelly-button" id="resetForm" type="button">
+              <div class="jb-bg"></div>
+              Start Again
+            </button>
+          </div>
+        </div>
+        <!-- INTELIGENT FORM -->
+        <div id="i-form">
+          <section class="form-content center">
+            <div class="choice-selected bs-xl-8"></div>
+            <!-- step 1 -->
+            <div class="step-item active" data-step="1">
+              <h2 class="bs-80 upper split chars">
+                Comment pouvons-nous vous aider ?
+              </h2>
+              <div class="select-btns">
+                <button
+                  class="jelly-button step-first step-btn hero-in"
+                  data-previous="1"
+                  data-step-target="2"
+                  name="Start a project"
+                  type="button"
+                >
+                  <div class="jb-bg"></div>
+                  <i class="circle-tag"> </i>
+                  <i class="circle-tag"> </i>
+                  Démarrer un projet
+                </button>
+                <a
+                  aria-label="Join our team"
+                  class="button hero-in"
+                  data-part1="auradoxa"
+                  data-part2="gmail"
+                  data-part3="com"
+                  href="contact.html"
+                  target="_blank"
+                >
+                  <span> </span>
+                  Rejoignez notre équipe
+                </a>
+                <a
+                  aria-label="Drop us a line"
+                  class="button hero-in"
+                  data-part1="auradoxa"
+                  data-part2="gmail"
+                  data-part3="com"
+                  href="contact.html"
+                  target="_blank"
+                >
+                  <span> </span>
+                  Écrivez-nous
+                </a>
+              </div>
+            </div>
+            <!-- step 2 -->
+            <div class="step-item" data-previous="0" data-step="2">
+              <h2 class="bs-80 upper">Quel type de projet ?</h2>
+              <div class="select-btns hero-in">
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="2"
+                    data-step-target="3"
+                    name="Full Website"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Site Web complet
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Site Web complet
+                  </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="2"
+                    data-step-target="3"
+                    name="UX/UI Design"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    e-commerce
+                  </button>
+                  <span class="travel-btn bs-tech upper"> e-commerce </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="2"
+                    data-step-target="3"
+                    name="Web Development"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Portfolio
+                  </button>
+                  <span class="travel-btn bs-tech upper"> Portfolio </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="2"
+                    data-step-target="3"
+                    name="Branding"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Branding
+                  </button>
+                  <span class="travel-btn bs-tech upper"> Branding </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="2"
+                    data-step-target="3"
+                    name="Marketing"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Realisation audiovisuelle
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Realisation audiovisuelle
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- step 3 -->
+            <div class="step-item" data-previous="1" data-step="3">
+              <h2 class="bs-80 upper">Gamme budgétaire</h2>
+              <div class="select-btns hero-in">
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="3"
+                    data-step-target="4"
+                    name="15k - 30k"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Vous avez un code promo
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Vous avez un code promo
+                  </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="3"
+                    data-step-target="4"
+                    name="30k - 50k"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    30 000 FCFA
+                  </button>
+                  <span class="travel-btn bs-tech upper"> 30 000 FCFA </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="3"
+                    data-step-target="4"
+                    name="50k - 75k"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    60 000 FCFA
+                  </button>
+                  <span class="travel-btn bs-tech upper"> 60 000 FCFA </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="3"
+                    data-step-target="4"
+                    name="75k - 100k"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    90 000 FCFA
+                  </button>
+                  <span class="travel-btn bs-tech upper"> 90 000 FCFA </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="3"
+                    data-step-target="4"
+                    name="100k +"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Demander un devis
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Demander un devis
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- step 4 -->
+            <div class="step-item" data-previous="2" data-step="4">
+              <h2 class="bs-80 upper">
+                comment avez-vous entendu parler de nous ?
+              </h2>
+              <div class="select-btns hero-in">
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="4"
+                    data-step-target="5"
+                    name="Awwwards"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Facebook
+                  </button>
+                  <span class="travel-btn bs-tech upper"> Facebook </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="4"
+                    data-step-target="5"
+                    name="Friend Referral"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Parrainage d'un ami
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Parrainage d'un ami
+                  </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="4"
+                    data-step-target="5"
+                    name="We did a project"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Nous avons réalisé un projet
+                  </button>
+                  <span class="travel-btn bs-tech upper">
+                    Nous avons réalisé un projet
+                  </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="4"
+                    data-step-target="5"
+                    name="Google"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Google
+                  </button>
+                  <span class="travel-btn bs-tech upper"> Google </span>
+                </div>
+                <div>
+                  <button
+                    class="jelly-button step-btn"
+                    data-previous="4"
+                    data-step-target="5"
+                    name="Article"
+                    type="button"
+                  >
+                    <div class="jb-bg"></div>
+                    <i class="circle-tag"> </i>
+                    <i class="circle-tag"> </i>
+                    Article
+                  </button>
+                  <span class="travel-btn bs-tech upper"> Article </span>
+                </div>
+              </div>
+            </div>
+            <!-- step 5 -->
+            <div class="step-item" data-previous="3" data-step="5">
+              <div class="bs-grid lg-wrap">
+                <div class="bs-xl-8 bs-lg-18 bs-xs-22">
+                  <h2 class="bs-80 upper left lg-center">
+                    Prêt à créer de la magie ?
+                  </h2>
+                </div>
+
+                <!-- ✅ restored missing xs grid structure -->
+                <div
+                  class="bs-xl-10 bs-lg-14 bs-lg-os-2 bs-sm-16 bs-sm-os-1 bs-xs-18 bs-xs-os-0 bs-xs-22"
+                >
+                  <form
+                    action="https://formspree.io/f/xlgweqbq"
+                    method="POST"
+                    id="intake-form"
+                  >
+                    <input
+                      type="hidden"
+                      name="project_type"
+                      id="project_type"
+                    />
+                    <input
+                      type="hidden"
+                      name="project_category"
+                      id="project_category"
+                    />
+                    <input
+                      type="hidden"
+                      name="budget_range"
+                      id="budget_range"
+                    />
+                    <input
+                      type="hidden"
+                      name="referral_source"
+                      id="referral_source"
+                    />
+                    <!-- Name inputs -->
+                    <div class="bs-grid input-row">
+                      <input
+                        name="fname"
+                        placeholder="Prénom *"
+                        required
+                        type="text"
+                      />
+                      <input
+                        name="lname"
+                        placeholder="Nom de famille *"
+                        required
+                        type="text"
+                      />
+                    </div>
+                    <!-- Contact inputs -->
+                    <div class="bs-grid input-row">
+                      <input
+                        id="phone"
+                        name="phone"
+                        placeholder="Téléphone (facultatif)"
+                        type="text"
+                      />
+                      <input
+                        id="email"
+                        name="email"
+                        placeholder="E-mail *"
+                        required
+                        type="email"
+                      />
+                    </div>
+
+                    <!-- Company + deadline -->
+                    <div class="bs-grid input-row">
+                      <input
+                        name="company"
+                        placeholder="Entreprise *"
+                        required
+                        type="text"
+                      />
+                      <input
+                        id="deadline"
+                        name="deadline"
+                        placeholder="Délai en semaines *"
+                        required
+                        type="text"
+                      />
+                    </div>
+
+                    <!-- ✅ submit row fixed -->
+                    <div class="bs-grid input-row input-submit">
+                      <textarea
+                        class="bs-xs-22"
+                        name="details"
+                        placeholder="Votre message ici..."
+                        rows="4"
+                      ></textarea>
+                      <button
+                        style="
+                          aspect-ratio: 1 / 1;
+                          background-color: #d62e49;
+                          border: none;
+                          border-radius: 50%;
+                          color: #eeeef2;
+                          cursor: pointer;
+                          flex: 0 0 25%;
+                          font-family:
+                            &quot;TT Lakes Neue&quot;, Impact, sans-serif;
+                          font-size: 12px;
+                          font-weight: 400;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Submit
+                      </button>
+                    </div>
+
+                    <input
+                      type="hidden"
+                      name="_subject"
+                      value="New Project Request"
+                    />
+                    <input type="hidden" name="_template" value="table" />
+                    <input type="hidden" name="_replyto" id="_replyto" />
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="step-back" data-state="1">
+            <div class="circle-icon">
+              <i> </i>
+              <span>
+                <img
+                  alt="arrow icon with hexagon tip"
+                  src="assets/img/svg/arrow-hex.svg"
+                />
+                <img
+                  alt="arrow icon with hexagon tip"
+                  src="assets/img/svg/arrow-hex.svg"
+                />
+              </span>
+            </div>
+          </div>
+          <div class="progress bs-xl-6 bs-sm-10 bs-xs-12">
+            <div class="progress-count bs-tech upper bs-12">
+              <div>
+                <span> 01 </span>
+                <span> 02 </span>
+                <span> 03 </span>
+                <span> 04 </span>
+                <span> 05 </span>
+              </div>
+            </div>
+            <div class="progress-bar bs-xl-6 bs-sm-8 bs-xs-9">
+              <svg height="9" width="11" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="m10.407 4.5-2.555 4H3.148l-2.555-4 2.555-4h4.704l2.555 4Z"
+                  fill="#D62E49"
+                  fill-rule="evenodd"
+                  stroke="#D62E49"
+                ></path>
+              </svg>
+              <div class="progress-step">
+                <div class="active"></div>
+                <div></div>
+              </div>
+              <svg height="9" width="11" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="m10.407 4.5-2.555 4H3.148l-2.555-4 2.555-4h4.704l2.555 4Z"
+                  fill="#1D2145"
+                  fill-rule="evenodd"
+                  stroke="#EEEEF2"
+                ></path>
+              </svg>
+            </div>
+            <div class="progress-total right bs-tech upper bs-12">05</div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- scripts -->
+    <script>
+      window.ASSETS = [
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20%20G%20C%20I%20N%20E%20C%20O%20N%20T%20E.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20O%20U%20M%20Z%20Y%20C%20O%20U%20T%20U%20R%20E.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20A%20L%20L%20O%20M%20A%20D%20J%20I.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20P%20R%20O%20A%20G%20R%20I.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20O%20L%20A%20C%20T%20I%20F%20L%20A%20B%20S.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20S%20U%20N%20U%20N%20D%20A%20R.jpg",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20O%20L%20Y%20M%20P%20E%20S%20D%20E%20S%20A%20R%20T%20S.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20E%20P%20R%20O%20S%20E.png",
+        "https://6989b1d62340f2566e76a5d6.imgix.net/A%20B%20C%20D%20E%20F%20S%20E%20N%20L%20I%20N%20K%20P%20R%20O.png",
+      ];
+    </script>
+    <script>
+      window.SLIDETITLE = [
+        "<a href='cine-conte.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Cine-conte<\/a>",
+        "<a href='oumzy-couture.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Oumzy-couture<\/a>",
+        "<a href='allo-madji.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Allo-madji\/a>",
+        "<a href='pro-agri.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Pro-agri<\/a>",
+        "<a href='oflactifs-labs.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Oflactifs-labs<\/a>",
+        "<a href='sunu-ndar.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Sunu-ndar<\/a>",
+        "<a href='olympedes-arts.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Olymp des arts.<\/a>",
+        "<a href='e-prose.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>E-prose<\/a>",
+        "<a href='senlinkpro.html' class='circle-link'><div class='circle-icon'><i><\/i><span><img src='assets/img/svg/arrow-hex.svg' alt='arrow icon with hexagon tip'><img src='assets/img/svg/arrow-hex.svg'><\/span><\/div>Senlinkpro<\/a>",
+      ];
+    </script>
+    <script>
+      window.SLIDESERVICE = [
+        "<li>Website Design<\/li><li>Animations<\/li><li>Creative Development<\/li><li>SEO<\/li>",
+        "<li>Website Design<\/li><li>Animations<\/li><li>Creative Development<\/li><li>SEO<\/li>",
+        "<li>Website Design<\/li><li>Development<\/li><li>Shopify<\/li><li>SEO<\/li>",
+        "<li>Website Design<\/li><li>Animations<\/li><li>Creative Development<\/li><li>SEO<\/li>",
+        "<li>Website Design<\/li><li>Animations<\/li><li>Creative Development<\/li><li>Marketing<\/li>",
+        "<li>Website Design<\/li><li>Development<\/li><li>SEO<\/li>",
+        "<li>Website Design<\/li><li>Animations<\/li>",
+        "<li>Website Design<\/li><li>Animations<\/li><li>Creative Development<\/li><li>Shopify<\/li>",
+        "<li>Website Design<\/li><li>Development<\/li><li>Marketing<\/li><li>SEO<\/li>",
+      ];
+    </script>
+    <script src="assets/dist/js/app.min.min.js"></script>
+    <script
+      crossorigin="anonymous"
+      integrity="sha512-GWXLkqxMENYgBdQvA/lTeOV+R2auhasgKQxjMTWBFt3Z6GJVZ9owiyAMOzz0Wt6J1ri8bf/g2kHJV0uvWpJTuw=="
+      referrerpolicy="no-referrer"
+      src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.147.0/three.min.js"
+    ></script>
+    <script src="assets/dist/js/utils/shaderUtils.js"></script>
+    <script src="assets/dist/js/utils/shaderUtils.js"></script>
+    <script src="assets/dist/js/honey-ball-src/shaders/bubble-shaders.js"></script>
+    <script src="assets/dist/js/honey-ball-src/shaders/honey-ball-shaders.js"></script>
+    <script src="assets/dist/js/honey-ball-src/bubbles-fbo.js"></script>
+    <script src="assets/dist/js/honey-ball-src/cam-parallax.js"></script>
+    <script src="assets/dist/js/honey-ball-src/honey-ball.js"></script>
+    <script src="assets/dist/js/honey-ball-src/main-three-scene.js"></script>
+    <script src="main.js"></script>
+    <!-- scripts -->
+  </body>
+</html>
